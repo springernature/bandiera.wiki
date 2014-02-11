@@ -26,7 +26,7 @@ When debugging queries that aren't returning what you expect it can be useful to
 
 ## API Endpoints
 
-* [[`GET /v1/all` - fetch all data.|API-Documentation/v1/Fetch-All-Data]]
+* `GET /v1/all` - [[fetch all data.|API-Documentation-v1-Fetch-All-Data]]
 * `GET /v1/groups` - fetch all groups.
 * `POST /v1/groups` - create a new group.
 * `GET /v1/groups/{group_name}/features` - fetch all features for a group.

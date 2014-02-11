@@ -6,6 +6,6 @@ Here you will find all the documentation to get you going using/running Bandiera
 * [[Running a Server]]
 * [[Developing Bandiera]]
 
-If you would like to talk to Bandiera in a language that doesn't have a client yet, you'll need to first write a client that talks to the API.
+If you would like to talk to Bandiera in a language that doesn't have a client yet, you'll need to talk to the API.
 
 * [[API Documentation]]

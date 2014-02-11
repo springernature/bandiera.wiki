@@ -1,7 +1,7 @@
 `GET /v1/all`
 
 ```
-http://test-bandiera.nature.com/api/v1/all
+http://bandiera.example.com/api/v1/all
 ```
 
 This endpoint returns all group and feature data within Bandiera.
@@ -9,7 +9,7 @@ This endpoint returns all group and feature data within Bandiera.
 Example Request:
 
 ```
-curl 'http://test-bandiera.nature.com/api/v1/all'
+curl 'http://bandiera.example.com/api/v1/all'
 ```
 
 Example Response:

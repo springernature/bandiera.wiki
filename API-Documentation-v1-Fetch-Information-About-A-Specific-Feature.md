@@ -1,7 +1,7 @@
 `GET /v1/groups/{group_name}/features/{feature_name}`
 
 ```
-http://test-bandiera.nature.com/api/v1/groups/{group_name}/features/{feature_name}
+http://bandiera.example.com/api/v1/groups/{group_name}/features/{feature_name}
 ```
 
 This endpoint returns the deatils of a given feature. **Please note the special use case of this endpoint detailed after the initial examples**.
@@ -9,7 +9,7 @@ This endpoint returns the deatils of a given feature. **Please note the special 
 Example Request:
 
 ```
-curl 'http://test-bandiera.nature.com/api/v1/groups/pubserv/features/show-article-metrics'
+curl 'http://bandiera.example.com/api/v1/groups/pubserv/features/show-article-metrics'
 ```
 
 Example Response:

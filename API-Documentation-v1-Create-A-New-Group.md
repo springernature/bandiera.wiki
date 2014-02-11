@@ -1,3 +1,5 @@
+`POST /v1/groups`
+
 ```
 http://test-bandiera.nature.com/api/v1/groups
 ```

@@ -1,5 +1,3 @@
-# Running a Bandiera Server
-
 The Bandiera server is written in Ruby, so you're going to need to be able to run a Ruby application within your organisation.
 
 1. Clone this repo.

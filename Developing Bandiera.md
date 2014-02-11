@@ -1,4 +1,4 @@
-# Developing Bandiera
+To work with Bandiera, you need to be comfortable working in Ruby, but the code itself is very very simple...
 
 1. Fork this repo.
 2. Run `bundle install`

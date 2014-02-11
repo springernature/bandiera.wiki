@@ -26,10 +26,10 @@ When debugging queries that aren't returning what you expect it can be useful to
 
 ## API Endpoints
 
-* `GET /v1/all` - [[fetch all data.|API-Documentation-v1-Fetch-All-Data]]
-* `GET /v1/groups` - fetch all groups.
-* `POST /v1/groups` - create a new group.
-* `GET /v1/groups/{group_name}/features` - fetch all features for a group.
-* `POST /v1/groups/{group_name}/features` - create a new feature within a group.
-* `GET /v1/groups/{group_name}/features/{feature_name}` - fetch information about a specific feature.
-* `PUT /v1/groups/{group_name}/features/{feature_name}` - update a specific feature.
+* `GET /v1/all` - [[fetch all data|API-Documentation-v1-Fetch-All-Data]].
+* `GET /v1/groups` - [[fetch all groups|API-Documentation-v1-Fetch-All-Groups]].
+* `POST /v1/groups` - [[create a new group|API-Documentation-v1-Create-A-New-Group]].
+* `GET /v1/groups/{group_name}/features` - [[fetch all features for a group|API-Documentation-v1-Fetch-All-Features-For-A-Group]].
+* `POST /v1/groups/{group_name}/features` - [[create a new feature within a group|API-Documentation-v1-Create-A-New-Feature-Within-A-Group]].
+* `GET /v1/groups/{group_name}/features/{feature_name}` - [[fetch information about a specific feature|API-Documentation-v1-Fetch-Information-About-A-Specific-Feature]].
+* `PUT /v1/groups/{group_name}/features/{feature_name}` - [[update a specific feature|API-Documentation-v1-Update-A-Specific-Feature]].

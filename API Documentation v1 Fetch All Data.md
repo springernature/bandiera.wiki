@@ -6,7 +6,7 @@ http://test-bandiera.nature.com/api/v1/all
 
 This endpoint returns all group and feature data within Bandiera.
 
-Example:
+Example Request:
 
 ```
 curl 'http://test-bandiera.nature.com/api/v1/all'

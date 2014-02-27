@@ -1,5 +1,5 @@
 Here is a list of known Bandiera client libraries, if there's not one for your language of choice, why not write one that talks to the simple [[REST API|API-Documentation]].
 
 * **Ruby** - [https://github.com/nature/bandiera-client-ruby](https://github.com/nature/bandiera-client-ruby)
-* **JavaScript** - _coming soon_
+* **Node** - [https://github.com/nature/bandiera-client-node](https://github.com/nature/bandiera-client-node)
 * **PHP** - _coming soon_

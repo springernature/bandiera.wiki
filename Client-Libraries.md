@@ -2,4 +2,4 @@ Here is a list of known Bandiera client libraries, if there's not one for your l
 
 * **Ruby** - [https://github.com/nature/bandiera-client-ruby](https://github.com/nature/bandiera-client-ruby)
 * **Node** - [https://github.com/nature/bandiera-client-node](https://github.com/nature/bandiera-client-node)
-* **PHP** - _coming soon_
+* **PHP** - [https://github.com/nature/bandiera-client-php](https://github.com/nature/bandiera-client-php)

@@ -27,7 +27,7 @@ curl 'http://example.com/api/v2/groups/pubserv/features?user_group=admin'
 }
 ```
 
-### When a Group or Feature Does Not Exist...
+### When a Group Does Not Exist...
 
 If you request information for a group that does not exist, Bandiera will return a default response (in this case an empty hash), along with a warning.
 

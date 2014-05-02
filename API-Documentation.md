@@ -20,9 +20,9 @@ http://bandiera.example.com/api/v2/groups/pubserv/features/show-article-metrics
 
 ## Response Codes
 
-By design, bandiera will **always** respond with a 200 (OK) HTTP status code. This is obvious for the `/all` endpoint, this is a valid and static endpoint, but it is particularly important on the last two (more dynamic) endpoint examples listed above.  Even if you request a group/feature that doesn't exist within the Bandiera database, you will still receive a 200 response.  More details on this functionallity and what it means can be found on the API endpoint detail pages below.
+By design, bandiera will **always** respond with a 200 (OK) HTTP status code<sup>†</sup>. This is obvious for the `/all` endpoint, this is a valid and static endpoint, but it is particularly important on the last two (more dynamic) endpoint examples listed above.  Even if you request a group/feature that doesn't exist within the Bandiera database, you will still receive a 200 response.  More details on this functionallity and what it means can be found on the API endpoint detail pages below.
 
-Obviously, if there is a server error, you **will** get a 500 HTTP status - your client library should/will handle this eventuality for you.
+<sup>†</sup> Obviously, if there is a server error, you **will** get a 500 HTTP status - your client library should/will handle this eventuality for you.
 
 ## API Endpoints
 

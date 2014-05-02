@@ -1,3 +1,7 @@
+**PLEASE NOTE:** This API interface is now deprecated and will be removed at some point in the future.
+
+***
+
 `POST /v1/groups/{group_name}/features`
 
 ```

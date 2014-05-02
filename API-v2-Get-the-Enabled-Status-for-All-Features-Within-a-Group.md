@@ -1,8 +1,8 @@
 `GET /v2/groups/{group_name}/features`
 
 ```
-http://bandiera.example.com/api/v2/groups/pubserv/features
-http://bandiera.example.com/api/v2/groups/pubserv/features?user_group=admin
+http://bandiera.example.com/api/v2/groups/{group_name}/features
+http://bandiera.example.com/api/v2/groups/{group_name}/features?user_group={a_user_group}
 ```
 
 This endpoint returns the enabled/disabled status (based on the passed URL parameters) for all feature flags for a given group within Bandiera.

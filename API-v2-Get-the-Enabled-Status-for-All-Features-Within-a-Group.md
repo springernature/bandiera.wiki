@@ -1,0 +1,28 @@
+`GET /v2/groups/{group_name}/features`
+
+```
+http://bandiera.example.com/api/v2/groups/pubserv/features
+http://bandiera.example.com/api/v2/groups/pubserv/features?user_group=admin
+```
+
+This endpoint returns the enabled/disabled status (based on the passed URL parameters) for all feature flags for a given group within Bandiera.
+
+Example Request:
+
+The following curl requests would show the enabled/disabled status for all the features in the group "pubserv" (with the second example passing through a `user_group` value of `admin` to be considered when setting the status of a feature flag):
+
+```
+curl 'http://bandiera.example.com/api/v2/all'
+curl 'http://bandiera.example.com/api/v2/all?user_group=admin'
+```
+
+Example Response:
+
+``` json
+{
+  "response": {
+    "show-article-metrics": true,
+    "show-new-search": false
+  }
+}
+```

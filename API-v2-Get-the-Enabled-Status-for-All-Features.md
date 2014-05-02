@@ -18,7 +18,7 @@ Example Response:
 
 ``` json
 {
-  "reponse": {
+  "response": {
     "pubserv": {
       "show-article-metrics": true,
       "show-new-search": false

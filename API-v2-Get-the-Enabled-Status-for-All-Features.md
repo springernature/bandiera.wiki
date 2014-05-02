@@ -2,7 +2,7 @@
 
 ```
 http://bandiera.example.com/api/v2/all
-http://bandiera.example.com/api/v2/all?user_group=admin
+http://bandiera.example.com/api/v2/all?user_group={a_user_group}
 ```
 
 This endpoint returns the enabled/disabled status (based on the passed URL parameters) for all feature flags within Bandiera.

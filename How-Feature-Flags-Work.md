@@ -9,8 +9,8 @@ We're not going to go into details about what feature flags (or feature toggles,
 
 In Bandiera (since version 2.0.0) there are two classes of feature flags:
 
-* Basic - binary operator, (no special user group configuration logic), it's `active` state translates directly into it's `enabled` state when your clients come to ask if a feature should be enabled or disabled.
-* User Group - ...
+* **Basic** - binary operator, (no special user group configuration logic), it's `active` state translates directly into it's `enabled` state when your clients come to ask if a feature should be enabled or disabled.
+* **User Group** - ...
 
 ## Basic Feature Flags
 

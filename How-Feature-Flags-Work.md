@@ -9,11 +9,11 @@ We're not going to go into details about what feature flags (or feature toggles,
 
 In Bandiera (since version 2.0.0) there are two classes of feature flags - 'basic' and 'user group'...
 
-## "Basic" Feature Flags
+## Basic Feature Flags
 
 Basic feature flags are binary operators that have no special configuration logic (i.e. the 'User Groups' fields in the edit form are blank).  In these features their `active` state translates directly into their `enabled` state when your clients come to ask if a feature should be enabled or disabled.
 
-## "User Group" Feature Flags
+## User Group Feature Flags
 
 A 'user group' feature flag is one where one or both of the fields in the 'User Groups' section of the edit form has some values entered in them (these flags will also have a tick in the 'User Groups?' column on the Bandiera home page).  In these features, the `active` state acts as follows:
 
@@ -24,11 +24,11 @@ If the `active` state is 'on', all API or client requests for the `enabled` stat
 
 ### Exact Match List
 
-
+...
 
 ### Regular Expression
 
-
+...
 
 ## Glossary
 

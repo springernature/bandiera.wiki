@@ -5,7 +5,7 @@ We're not going to go into details about what feature flags (or feature toggles,
 * http://blog.disqus.com/post/789540337/partial-deployment-with-feature-switches
 * http://codeascraft.com/2011/02/04/how-does-etsy-manage-development-and-operations/
 
-# Features in Bandiera
+# Feature Flags in Bandiera
 
 In Bandiera (since version 2.0.0) there are two classes of feature flags - 'basic' and 'user group'...
 

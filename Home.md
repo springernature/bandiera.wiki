@@ -3,6 +3,7 @@ Welcome to the bandiera wiki!
 Here you will find all the documentation to get you going using/running Bandiera.
 
 * [[Client Libraries]]
+* [[How Feature Flags Work]]
 * [[Running a Server]]
 * [[Developing Bandiera]]
 

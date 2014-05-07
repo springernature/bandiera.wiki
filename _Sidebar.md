@@ -1,5 +1,6 @@
 * [[Home]]
 * [[How Feature Flags Work]]
+* [[Do's & Dont's of Feature Flagging]]
 * [[Client Libraries]]
 * [[Running a Server]]
 * [[Developing Bandiera]]

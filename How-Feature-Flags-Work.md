@@ -36,11 +36,15 @@ i.e. If you have a regular expression of '.+_admin', then anything that ends in 
 
 ### Mixing Exact Matches and Regular Expressions
 
-...
+With the User Groups feature, you can use an Exact Match List or a Regular Expression, or a combination of both, it's up to you. But it is worth noting that if either the Exact Match List or the Regular Expression matches the incoming `user_group` parameter, `enabled` will return 'true' (so it's essentially OR logic).
 
 ### How to Use User Groups
 
-...
+There is no strict or prescribed way in which you should use User Groups within your applications - it's really up to you to decide what is most appropriate for you, but here are a couple of ways in which we have used/tested this feature:
+
+1. Using a user role (or authorisation group) from within your application - i.e. 'Editor', 'Publishing Manager', 'Admin' - this allows you to expose new functionality to a defined group of users before rolling them out to the whole user base<sup>††</sup>.
+2. Using a whitelist of user emails (Exact Match List) - this allows you to expose new functionality to a select group of users before rolling out to the whole user base.
+3. Using a Regular Expression to match user emails (i.e. '.+@example.com') - this allows **all** users with a xxx@example.com user email address to see a new feature before it's rolled out to the whole user base.
 
 ## Glossary
 
@@ -51,3 +55,4 @@ i.e. If you have a regular expression of '.+_admin', then anything that ends in 
 
 <sup>†</sup> This is not strictly correct as it is possible for you to configure a regular expression user group that matches an empty string or no value - but if you do that, it's your choice...
 
+<sup>††</sup> This almost sounds like Bandiera 'could' be used as an authorisation framework within an application - this would be a **bad idea** and not a use case we'd support...

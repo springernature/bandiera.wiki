@@ -8,7 +8,7 @@ We're not going to go into details about what feature flags (or feature toggles,
 
 # Feature Flags in Bandiera
 
-In Bandiera (since version 2.0.0) there are two classes of feature flags - 'basic' and 'user group'...
+In Bandiera (since version 2.1.0) there are two classes of feature flags - 'basic', 'user group' and 'percentage'...
 
 ## Basic Feature Flags
 
@@ -16,12 +16,12 @@ Basic feature flags are binary operators that have no special configuration logi
 
 ## User Group Feature Flags
 
-A 'user group' feature flag is one where one or both of the fields in the 'User Groups' section of the edit form has some values entered in them (these flags will also have a tick in the 'User Groups?' column on the Bandiera home page).  In these features, the `active` state acts as follows:
+A 'user group' feature flag is one where one or both of the fields in the 'User Groups' section of the edit form has some values entered in them (these flags will also have a tick in the 'User Groups' column on the Bandiera home page).  In these features, the `active` state acts as follows:
 
 * `active` is 'on' - consider the user group settings before responding with an `enabled` state (on a per-request basis).
 * `active` is 'off' - the `enabled` state will **always** be 'false'.
 
-If the `active` state is 'on', all API or client requests for the `enabled` state should also supply a `user_group` parameter when asking if a feature flag is enabled or not - **if this parameter is not passed through**, it is *most* likely the `enabled` state will **always** be false<sup>†</sup>.  Please consult the documentation for your client library as to how to pass this value through, or the [[API Documentation]] if you are using the API directly.
+If the `active` state is 'on', all API or client requests for the `enabled` state should also supply a `user_group` parameter when asking if a feature flag is enabled or not - **if this parameter is not passed through**, it is *most* likely the `enabled` state will **always** be false<sup>†,††</sup>.  Please consult the documentation for your client library as to how to pass this value through, or the [[API Documentation]] if you are using the API directly.
 
 ### Exact Match List
 
@@ -43,9 +43,30 @@ With the User Groups feature, you can use an Exact Match List or a Regular Expre
 
 There is no strict or prescribed way in which you should use User Groups within your applications - it's really up to you to decide what is most appropriate for you, but here are a couple of ways in which we have used/tested this feature:
 
-1. Using a user role (or authorisation group) from within your application - i.e. 'Editor', 'Publishing Manager', 'Admin' - this allows you to expose new functionality to a defined group of users before rolling them out to the whole user base<sup>††</sup>.
+1. Using a user role (or authorisation group) from within your application - i.e. 'Editor', 'Publishing Manager', 'Admin' - this allows you to expose new functionality to a defined group of users before rolling them out to the whole user base<sup>†††</sup>.
 2. Using a whitelist of user emails (Exact Match List) - this allows you to expose new functionality to a select group of users before rolling out to the whole user base.
 3. Using a Regular Expression to match user emails (i.e. '.+@example.com') - this allows **all** users with a xxx@example.com user email address to see a new feature before it's rolled out to the whole user base.
+
+## Percentage Feature Flags
+
+A 'percentage' feature flag is one where the drop-down field in the 'Percentage of Users' section of the edit form has any value selected (these flags will also have a tick in the 'User %' column on the Bandiera home page). In these features, the `active` state acts as follows:
+
+* `active` is 'on' - consider the percentage settings before responding with an `enabled` state (on a per-request basis).
+* `active` is 'off' - the `enabled` state will **always** be 'false'.
+
+If the `active` state is 'on', all API or client requests for the `enabled` state should also supply a `user_id` parameter when asking if a feature flag is enabled or not - **if this parameter is not passed through**, it is *most* likely the `enabled` state will **always** be false<sup>††</sup>.  Please consult the documentation for your client library as to how to pass this value through, or the [[API Documentation]] if you are using the API directly.
+
+### How to Use Percentage Feature Flags
+
+
+--- NEED TO FLESH THIS OUT ---
+
+
+## Using Both User Groups and Percentages Within a Feature Flag
+
+
+--- NEED TO FLESH THIS OUT ---
+
 
 ## Glossary
 
@@ -56,4 +77,6 @@ There is no strict or prescribed way in which you should use User Groups within 
 
 <sup>†</sup> This is not strictly correct as it is possible for you to configure a regular expression user group that matches an empty string or no value - but if you do that, it's your choice...
 
-<sup>††</sup> This almost sounds like Bandiera 'could' be used as an authorisation framework within an application - this would be a **bad idea** and not a use case we'd support...
+<sup>††</sup> If you're using a combination of both 'user groups' and 'percentage' options on a flag, you could still have a feature enabled if only one of the params (`user_group` and `user_id`) is passed as either the 'user group' or 'percentage' conditions could be met.
+
+<sup>†††</sup> This almost sounds like Bandiera 'could' be used as an authorisation framework within an application - this would be a **bad idea** and not a use case we'd support...

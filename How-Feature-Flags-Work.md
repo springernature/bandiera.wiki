@@ -58,15 +58,15 @@ If the `active` state is 'on', all API or client requests for the `enabled` stat
 
 ### How to Use Percentage Feature Flags
 
-
---- NEED TO FLESH THIS OUT ---
-
+Like the User Group flags, there is no real prescribed way in  which you should use Percentage flags within your applications.  The way we have used them is when we have a new feature that relies on a new piece of infrastructure or service, we have progressively enabled the new feature to our users, checking the load and response times on the new component as we go - i.e. start at 10% then check everything is ok after an hour or so, increase the percentage up to 20% do the same again and repeat until we are at 100% of the user base and all systems are stable.
 
 ## Using Both User Groups and Percentages Within a Feature Flag
 
+With Bandiera you are not limited to only using User Group or Percentage based flags - you can combine them in order to display new features to known users (via user group matching) and a selection of the rest of your user base (via percentages).
 
---- NEED TO FLESH THIS OUT ---
+The way in which combining these two options work is that Bandiera first checks the `user_group` passed through to the API, if this matches any of the user group options set, the `enabled` state will be true/on; if none of the user group options matches, and a percentage option has been set, the `user_id` passed to the API is considered and if this user falls into the set percentage, the `enabled` state will be true/on, otherwise it will be false/off.
 
+Obviously if the `active` state on the flag is false/off, the feature will **always** return a `enabled` state of false/off.
 
 ## Glossary
 
@@ -79,4 +79,4 @@ If the `active` state is 'on', all API or client requests for the `enabled` stat
 
 <sup>††</sup> If you're using a combination of both 'user groups' and 'percentage' options on a flag, you could still have a feature enabled if only one of the params (`user_group` and `user_id`) is passed as either the 'user group' or 'percentage' conditions could be met.
 
-<sup>†††</sup> This almost sounds like Bandiera 'could' be used as an authorisation framework within an application - this would be a **bad idea** and not a use case we'd support...
+<sup>†††</sup> This almost sounds like Bandiera 'could' be used as an authorisation framework within an application - this would be a **bad idea<sup>TM</sup>** and not a use case we'd support...

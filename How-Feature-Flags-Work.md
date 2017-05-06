@@ -8,7 +8,7 @@ We're not going to go into details about what feature flags (or feature toggles,
 
 # Feature Flags in Bandiera
 
-In Bandiera (since version 2.1.0) there are two classes of feature flags - 'basic', 'user group' and 'percentage'...
+In Bandiera there are four classes of feature flags - 'basic', 'user group', 'percentage' and 'date bound'...
 
 ## Basic Feature Flags
 
@@ -67,6 +67,28 @@ With Bandiera you are not limited to only using User Group or Percentage based f
 The way in which combining these two options work is that Bandiera first checks the `user_group` passed through to the API, if this matches any of the user group options set, the `enabled` state will be true/on; if none of the user group options matches, and a percentage option has been set, the `user_id` passed to the API is considered and if this user falls into the set percentage, the `enabled` state will be true/on, otherwise it will be false/off.
 
 Obviously if the `active` state on the flag is false/off, the feature will **always** return a `enabled` state of false/off.
+
+## Date Bound Feature Flags
+
+A 'date bound' feature flag is one where both of the fields in the 'Date Rage' section of the edit form have been filled in (these flags will also have a tick in the 'Date Range' column on the Bandiera home page). In these features, the `active` state acts as follows:
+
+* `active` is 'on' - consider if the current date and time fall within the range provided before responding with an `enabled`.
+* `active` is 'off' - the `enabled` state will **always** be 'false'.
+
+If using 'date bound' flags, it is important to note that all date/time values stored within the application, and used during calculations will be in the time zone of the server which is running Bandiera. For example, if you use the default Docker image that comes with Bandiera, your Bandiera instance will use UTC +0000 for all dates. This means you must adjust your ranges to account for your local time zone offset e.g. if you were creating a flag to turn on at `2017-05-02 00:01 +0100` your flag's start date would need to be `2017-05-01 23:01 +0000`.
+
+### How to Use Date Bound Feature Flags
+
+Like the other flag types, there is no real prescribed way in  which you should use Date Bound flags within your applications. These types of flags have been used by the UK Parliament to enable additional features around general elections and other constitutional events.
+
+## Using Dates with User Groups or Percentages Within a Feature Flag
+
+With Bandiera, you are free to use Dates with both User Groups or Percentages.
+
+The way in which combining options works is that Bandiera first will check if the User Group or Percentage rules are passing as `enabled`. Then, providing the current date/time is in the date range of the flag, `enabled` is passed as `true`. If the current date/time falls outside of our allowed range, `enabled` is set to `false`.
+
+Obviously if the `active` state on the flag is false/off, the feature will **always** return a `enabled` state of false/off.
+
 
 ## Glossary
 
